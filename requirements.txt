@@ -1,0 +1,7 @@
+flask
+gunicorn
+pdfplumber
+mysql-connector-python
+python-dotenv
+requests
+pillow
